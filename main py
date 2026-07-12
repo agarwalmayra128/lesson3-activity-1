@@ -1,0 +1,15 @@
+name = aradhya
+age = 11
+weight = 40kg
+status = true
+
+
+print("name :" , name)
+print("data type of name is", type(name))
+
+print("age:" , age)
+print("data type of name is", type(age))
+
+print("weight :", weight)
+print("status :" , status)
+print("data type of name is" , type(status))
